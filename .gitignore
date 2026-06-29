@@ -1,0 +1,15 @@
+# Build outputs
+build/
+
+# Generated ISO image
+myos.iso
+
+# Generated ISO staging tree
+isodir/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
+# Phase
+Phase.md
